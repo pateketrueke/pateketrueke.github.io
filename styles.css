@@ -500,6 +500,16 @@ li {
           animation-iteration-count: infinite;
   box-shadow: var(--shadow-lg), 0 0 40px var(--color-accent);
 }
+#nav .floating.logo img {
+  -webkit-filter: brightness(0) invert(1);
+          filter: brightness(0) invert(1);
+}
+@media (prefers-color-scheme: light) {
+  #nav .floating.logo img {
+    -webkit-filter: brightness(0);
+            filter: brightness(0);
+  }
+}
 #nav .floating:before {
   -webkit-animation-name: increase;
           animation-name: increase;
